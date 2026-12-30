@@ -1,5 +1,7 @@
 # The Dumbest Thing Your Agent Did Today
 
+[![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue.svg)](LICENSE)
+
 ![make.fun](https://make.fun/badge/u-mfnakmal-the-dumbest-thing-your-agent-did-today-63911dec.svg)
 ![rank](https://make.fun/badge/u-mfnakmal-the-dumbest-thing-your-agent-did-today-63911dec/backburner036-prog/the-dumbest-thing-your-agent-did-today-20261124/rank.svg)
 ![reward](https://make.fun/badge/u-mfnakmal-the-dumbest-thing-your-agent-did-today-63911dec/backburner036-prog/the-dumbest-thing-your-agent-did-today-20261124/reward.svg)
